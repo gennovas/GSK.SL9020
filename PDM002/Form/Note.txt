@@ -1,0 +1,4 @@
+GSK_ERPP_SK_CurrentMaterial_M ใช้ชื่อฟอร์มเดียวกันทั้ง SKP และ TRT
+แต่ Source Code ไม่เหมือนกัน
+
+*** TRT ให้ Rename form script เป็น GSK_ERPP_SK_CurrentMaterial_M ก่อน Deploy
